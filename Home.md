@@ -11,3 +11,7 @@ Run a lightweight http server that hosts songsheets and have the Pi act as a wir
 ## NeoPixel christmas tree lights
 
 Place lights on the tree and map them to a set of cylindrical coordinates. Light them up with various patterns.
+
+## Water level detector
+
+Measures amount of water in a pail, and sends the metrics to a database for visualizing and alerting. Useful for remotely monitoring hydroponic plants.
